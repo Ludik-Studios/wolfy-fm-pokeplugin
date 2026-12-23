@@ -1,0 +1,413 @@
+﻿/* ==========================================================================
+   PLUGIN POKÉMON — SKINS GENERACIONALES (Compatibles con Wolfy-FM y Plugin)
+   ========================================================================== */
+
+/* GEN 1: GAME BOY CLÁSICO (Matriz de puntos verde) */
+html[data-skin="pk_gen1"],
+html[data-os][data-skin="pk_gen1"] {
+    --bg-main: #8bac0f;
+    --body-bg: #8bac0f;
+    --bg-texture: repeating-linear-gradient(
+            0deg,
+            rgba(15, 56, 15, 0.10) 0px,
+            rgba(15, 56, 15, 0.10) 1px,
+            transparent 1px,
+            transparent 3px
+    );
+    --backdrop-blur: none;
+    --title-start: #0f380f;
+    --title-end: #306230;
+    --title-text: #9bbc0f;
+    --text-main: #0f380f;
+    --inset-bg: #9bbc0f;
+    --btn-bg: #7fa00d;
+    --btn-hover-bg: #9bbc0f;
+    --btn-active-bg: #306230;
+    --btn-text: #0f380f;
+    --btn-active-text: #9bbc0f;
+    --border-light: #a8c91a;
+    --border-inner-light: #9bbc0f;
+    --border-shadow: #306230;
+    --border-dark: #0f380f;
+    --accent-color: #0f380f;
+    --progress-fill: #306230;
+    --menu-hover-bg: #0f380f;
+    --menu-hover-text: #9bbc0f;
+}
+
+/* GEN 2: JOHTO (Oro / Plata / Cristal — marco dorado crema y azul real) */
+html[data-skin="pk_gen2"],
+html[data-os][data-skin="pk_gen2"] {
+    --bg-main: #f2e5bd;
+    --body-bg: #f2e5bd;
+    --bg-texture: linear-gradient(180deg, rgba(255, 255, 255, 0.45), rgba(184, 138, 30, 0.18));
+    --backdrop-blur: none;
+    --title-start: #183075;
+    --title-end: #c49218;
+    --title-text: #fff8db;
+    --text-main: #1b2238;
+    --inset-bg: #fffdf4;
+    --btn-bg: #e7d39c;
+    --btn-hover-bg: #f7ecc8;
+    --btn-active-bg: #234399;
+    --btn-text: #1b2238;
+    --btn-active-text: #fff8db;
+    --border-light: #ffffff;
+    --border-inner-light: #faf4e1;
+    --border-shadow: #9b8447;
+    --border-dark: #25335c;
+    --accent-color: #c79316;
+    --progress-fill: #274c9b;
+    --menu-hover-bg: #183075;
+    --menu-hover-text: #fff8db;
+}
+
+/* GEN 3: HOENN GBA (Esmeralda / PokéNav — verde esmeralda y turquesa) */
+html[data-skin="pk_gen3"],
+html[data-os][data-skin="pk_gen3"] {
+    --bg-main: #bfead5;
+    --body-bg: #bfead5;
+    --bg-texture: repeating-linear-gradient(
+            135deg,
+            rgba(20, 99, 86, 0.08) 0px,
+            rgba(20, 99, 86, 0.08) 6px,
+            transparent 6px,
+            transparent 12px
+    );
+    --backdrop-blur: none;
+    --title-start: #0f5c4e;
+    --title-end: #2cb580;
+    --title-text: #ffffff;
+    --text-main: #0c2e27;
+    --inset-bg: #f0fdf7;
+    --btn-bg: #a3dfc3;
+    --btn-hover-bg: #cdf3e1;
+    --btn-active-bg: #146356;
+    --btn-text: #0c2e27;
+    --btn-active-text: #ffffff;
+    --border-light: #ffffff;
+    --border-inner-light: #e5faef;
+    --border-shadow: #3f826a;
+    --border-dark: #103a2f;
+    --accent-color: #168a63;
+    --progress-fill: #1ca66d;
+    --menu-hover-bg: #0f5c4e;
+    --menu-hover-text: #ffffff;
+}
+
+/* GEN 4: SINNOH DS (Platino / Pokétch — grafito técnico oscuro y cian) */
+html[data-skin="pk_gen4"],
+html[data-os][data-skin="pk_gen4"] {
+    --bg-main: #252c3a;
+    --body-bg: #252c3a;
+    --bg-texture: repeating-linear-gradient(
+            0deg,
+            rgba(76, 201, 240, 0.06) 0px,
+            rgba(76, 201, 240, 0.06) 1px,
+            transparent 1px,
+            transparent 4px
+    );
+    --backdrop-blur: none;
+    color-scheme: dark;
+    --title-start: #141a26;
+    --title-end: #1f87ad;
+    --title-text: #e8fbff;
+    --text-main: #e6eef7;
+    --inset-bg: #171c26;
+    --btn-bg: #343e52;
+    --btn-hover-bg: #45526b;
+    --btn-active-bg: #227ea1;
+    --btn-text: #eef6ff;
+    --btn-active-text: #ffffff;
+    --border-light: #5c7091;
+    --border-inner-light: #435069;
+    --border-shadow: #11151d;
+    --border-dark: #080a0f;
+    --accent-color: #4cc9f0;
+    --progress-fill: #38b6dc;
+    --menu-hover-bg: #1f87ad;
+    --menu-hover-text: #ffffff;
+}
+
+/* GEN 5: TESELIA DS (Blanco / Negro — alto contraste geométrico) */
+html[data-skin="pk_gen5"],
+html[data-os][data-skin="pk_gen5"] {
+    --bg-main: #dde2ea;
+    --body-bg: #dde2ea;
+    --bg-texture: linear-gradient(
+            135deg,
+            rgba(255, 255, 255, 0.7) 0%,
+            rgba(17, 20, 26, 0.06) 50%,
+            rgba(255, 255, 255, 0.55) 100%
+    );
+    --backdrop-blur: none;
+    --title-start: #0e1116;
+    --title-end: #38404d;
+    --title-text: #ffffff;
+    --text-main: #111317;
+    --inset-bg: #ffffff;
+    --btn-bg: #cbd2de;
+    --btn-hover-bg: #edf0f5;
+    --btn-active-bg: #14181f;
+    --btn-text: #111317;
+    --btn-active-text: #ffffff;
+    --border-light: #ffffff;
+    --border-inner-light: #f0f2f5;
+    --border-shadow: #6e7787;
+    --border-dark: #0e1116;
+    --accent-color: #00a896;
+    --progress-fill: #00a896;
+    --menu-hover-bg: #14181f;
+    --menu-hover-text: #ffffff;
+}
+
+/* MODERNA: POKÉDEX ROTOM (Rojo Poké Ball, blanco limpio y contraste fuerte) */
+html[data-skin="pk_rotom"],
+html[data-os][data-skin="pk_rotom"] {
+    --bg-main: #fcecee;
+    --body-bg: #fcecee;
+    --bg-texture: linear-gradient(180deg, rgba(230, 57, 70, 0.14) 0%, rgba(255, 255, 255, 0.4) 55%);
+    --backdrop-blur: none;
+    --title-start: #a8121f;
+    --title-end: #e63946;
+    --title-text: #ffffff;
+    --text-main: #221619;
+    --inset-bg: #ffffff;
+    --btn-bg: #f5d8dc;
+    --btn-hover-bg: #ffe8eb;
+    --btn-active-bg: #d92638;
+    --btn-text: #221619;
+    --btn-active-text: #ffffff;
+    --border-light: #ffffff;
+    --border-inner-light: #fff3f4;
+    --border-shadow: #c28088;
+    --border-dark: #4a1219;
+    --accent-color: #e63946;
+    --progress-fill: #e63946;
+    --menu-hover-bg: #d92638;
+    --menu-hover-text: #ffffff;
+}
+
+/* ==========================================================================
+   APLICACIÓN DIRECTA DE LA SKIN SOBRE CUALQUIER ESTILO DE SO / VENTANA
+   ========================================================================== */
+html[data-skin^="pk_"] {
+    accent-color: var(--accent-color);
+}
+
+html[data-skin^="pk_"] .win98-window,
+html[data-os][data-skin^="pk_"] .win98-window,
+html[data-skin^="pk_"][data-msn-mode="global"] .msn-window,
+html[data-os][data-skin^="pk_"][data-msn-mode="global"] .msn-window {
+    background-color: var(--bg-main) !important;
+    background-image: var(--bg-texture) !important;
+    color: var(--text-main) !important;
+}
+
+html[data-skin^="pk_"] .title-bar,
+html[data-os][data-skin^="pk_"] .title-bar,
+html[data-skin^="pk_"][data-msn-mode="global"] .msn-titlebar,
+html[data-os][data-skin^="pk_"][data-msn-mode="global"] .msn-titlebar {
+    background-color: var(--title-start) !important;
+    background-image: linear-gradient(90deg, var(--title-start) 0%, var(--title-end) 100%) !important;
+    color: var(--title-text) !important;
+}
+
+html[data-skin^="pk_"] .title-bar-text,
+html[data-os][data-skin^="pk_"] .title-bar-text {
+    color: var(--title-text) !important;
+}
+
+html[data-skin^="pk_"] .tab-surface,
+html[data-os][data-skin^="pk_"] .tab-surface,
+html[data-skin^="pk_"] .tab-btn.active,
+html[data-os][data-skin^="pk_"] .tab-btn.active {
+    background-color: var(--bg-main) !important;
+    color: var(--text-main) !important;
+    border-color: var(--border-shadow) !important;
+}
+
+html[data-skin^="pk_"] .tab-btn,
+html[data-os][data-skin^="pk_"] .tab-btn,
+html[data-skin^="pk_"] .win98-btn,
+html[data-os][data-skin^="pk_"] .win98-btn {
+    background-color: var(--btn-bg) !important;
+    background-image: none !important;
+    color: var(--btn-text) !important;
+}
+
+html[data-skin^="pk_"] .win98-btn:hover,
+html[data-os][data-skin^="pk_"] .win98-btn:hover {
+    background-color: var(--btn-hover-bg) !important;
+}
+
+html[data-skin^="pk_"] .win98-btn.is-active,
+html[data-os][data-skin^="pk_"] .win98-btn.is-active,
+html[data-skin^="pk_"] .win98-btn:active,
+html[data-os][data-skin^="pk_"] .win98-btn:active {
+    background-color: var(--btn-active-bg) !important;
+    color: var(--btn-active-text) !important;
+}
+
+html[data-skin^="pk_"] .win98-group,
+html[data-os][data-skin^="pk_"] .win98-group {
+    border-color: var(--border-shadow) !important;
+    color: var(--text-main) !important;
+}
+
+html[data-skin^="pk_"] .win98-group legend,
+html[data-os][data-skin^="pk_"] .win98-group legend,
+html[data-skin^="pk_"] .status-bar,
+html[data-os][data-skin^="pk_"] .status-bar,
+html[data-skin^="pk_"] .menu-bar,
+html[data-os][data-skin^="pk_"] .menu-bar,
+html[data-skin^="pk_"] .menu-item,
+html[data-os][data-skin^="pk_"] .menu-item,
+html[data-skin^="pk_"] .field-label,
+html[data-os][data-skin^="pk_"] .field-label,
+html[data-skin^="pk_"] .marquee-hint,
+html[data-os][data-skin^="pk_"] .marquee-hint,
+html[data-skin^="pk_"] .conn-status-row,
+html[data-os][data-skin^="pk_"] .conn-status-row,
+html[data-skin^="pk_"] .conn-hint,
+html[data-os][data-skin^="pk_"] .conn-hint,
+html[data-skin^="pk_"] .profile-meta-line,
+html[data-os][data-skin^="pk_"] .profile-meta-line,
+html[data-skin^="pk_"] label,
+html[data-os][data-skin^="pk_"] label {
+    color: var(--text-main) !important;
+}
+
+html[data-skin^="pk_"] .menu-item:hover,
+html[data-os][data-skin^="pk_"] .menu-item:hover {
+    background-color: var(--menu-hover-bg) !important;
+    color: var(--menu-hover-text) !important;
+}
+
+/* Inputs, selects, opciones y menús desplegables (Panel + Perfiles) */
+html[data-skin^="pk_"] input[type="text"],
+html[data-skin^="pk_"] input[type="password"],
+html[data-skin^="pk_"] input[type="number"],
+html[data-skin^="pk_"] input[type="search"],
+html[data-skin^="pk_"] textarea,
+html[data-skin^="pk_"] select,
+html[data-skin^="pk_"] .win98-select,
+html[data-skin^="pk_"] .profile-res-input,
+html[data-skin^="pk_"] .profile-res-select,
+html[data-skin^="pk_"] .profile-name-input {
+    background-color: var(--inset-bg) !important;
+    color: var(--text-main) !important;
+    border: 1.5px solid var(--border-shadow) !important;
+    box-shadow: inset 1px 1px 0 var(--border-dark) !important;
+    outline-color: var(--accent-color) !important;
+}
+
+html[data-skin^="pk_"] select option,
+html[data-skin^="pk_"] .win98-select option,
+html[data-skin^="pk_"] .profile-res-select option {
+    background-color: var(--inset-bg) !important;
+    color: var(--text-main) !important;
+}
+
+html[data-skin^="pk_"] input::placeholder,
+html[data-skin^="pk_"] textarea::placeholder {
+    color: var(--text-main) !important;
+    opacity: 0.58 !important;
+}
+
+html[data-skin^="pk_"] input[type="file"] {
+    color: var(--text-main) !important;
+}
+
+html[data-skin^="pk_"] input[type="file"]::file-selector-button {
+    background-color: var(--btn-bg) !important;
+    color: var(--btn-text) !important;
+    border: 1.5px solid var(--border-dark) !important;
+    padding: 2px 8px;
+    cursor: pointer;
+}
+
+/* Menús estilo Valve y dropdown de skins */
+html[data-skin^="pk_"] .valve-menu,
+html[data-skin^="pk_"] .skins-dropdown {
+    background-color: var(--inset-bg) !important;
+    color: var(--text-main) !important;
+    border-color: var(--border-dark) !important;
+}
+
+html[data-skin^="pk_"] .valve-option,
+html[data-skin^="pk_"] .skin-option {
+    color: var(--text-main) !important;
+}
+
+html[data-skin^="pk_"] .valve-option:hover,
+html[data-skin^="pk_"] .valve-option.is-selected,
+html[data-skin^="pk_"] .skin-option:hover {
+    background-color: var(--menu-hover-bg) !important;
+    color: var(--menu-hover-text) !important;
+}
+
+/* Tarjetas internas (Reproductor, Contador, Perfiles, Dock lateral) */
+html[data-skin^="pk_"] .media-preview,
+html[data-skin^="pk_"] .live-stat-card,
+html[data-skin^="pk_"] .profile-row,
+html[data-skin^="pk_"] .profiles-empty,
+html[data-skin^="pk_"] .layer-row,
+html[data-skin^="pk_"] .layers-empty,
+html[data-skin^="pk_"] .exp-drop-box,
+html[data-skin^="pk_"] .pk-dock-slot,
+html[data-skin^="pk_"] .pk-dock-results,
+html[data-skin^="pk_"] .pk-dock-badge-btn {
+    background-color: var(--inset-bg) !important;
+    color: var(--text-main) !important;
+    border-color: var(--border-shadow) !important;
+}
+
+html[data-skin^="pk_"] .exp-drop-box:hover,
+html[data-skin^="pk_"] .exp-drop-box.is-drag-over {
+    background-color: var(--btn-hover-bg) !important;
+    outline-color: var(--accent-color) !important;
+}
+
+html[data-skin^="pk_"] .exp-drop-icon,
+html[data-skin^="pk_"] .exp-drop-title,
+html[data-skin^="pk_"] .exp-drop-sub,
+html[data-skin^="pk_"] .media-title,
+html[data-skin^="pk_"] .media-artist,
+html[data-skin^="pk_"] .profile-name-display {
+    color: var(--text-main) !important;
+}
+
+/* Barras de progreso (contraste nítido del texto sobre la barra llena) */
+html[data-skin^="pk_"] .timer-box,
+html[data-os][data-skin^="pk_"] .timer-box {
+    background-color: var(--inset-bg) !important;
+    border-color: var(--border-dark) !important;
+}
+
+html[data-skin^="pk_"] .progress-fill,
+html[data-os][data-skin^="pk_"] .progress-fill {
+    background-color: var(--progress-fill) !important;
+}
+
+html[data-skin^="pk_"] .timer-text,
+html[data-skin^="pk_"] .stat-value {
+    color: var(--text-main) !important;
+    text-shadow:
+            -1px -1px 0 var(--inset-bg),
+            1px -1px 0 var(--inset-bg),
+            -1px  1px 0 var(--inset-bg),
+            1px  1px 0 var(--inset-bg);
+}
+
+/* Ajuste fino en Gen 4 (oscura): texto blanco puro sobre barras y estado */
+html[data-skin="pk_gen4"] .timer-text,
+html[data-skin="pk_gen4"] .stat-value {
+    color: #ffffff !important;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85) !important;
+}
+
+/* Ajuste fino en Gen 1 (Game Boy): marco de barra y texto muy legibles */
+html[data-skin="pk_gen1"] .progress-fill {
+    background-color: #4f7d24 !important;
+}

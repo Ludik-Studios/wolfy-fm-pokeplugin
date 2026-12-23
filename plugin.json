@@ -1,0 +1,53 @@
+﻿{
+  "id": "pokemon",
+  "name": "Pokémon Overlay Pack",
+  "version": "1.0.0",
+  "author": "Wolfy",
+  "description": "Equipo Pokémon (6 slots con PokéAPI), vitrina de medallas por juego y skins generacionales.",
+  "enabled": true,
+  "skinsCss": "skins.css",
+  "skins": [
+    { "id": "pk_gen1",   "name": "Pokémon Gen 1 (Game Boy)", "swatch": "linear-gradient(135deg, #9bbc0f 0%, #306230 100%)" },
+    { "id": "pk_gen2",   "name": "Pokémon Gen 2 (Johto)",    "swatch": "linear-gradient(135deg, #f4d35e 0%, #3b4cca 100%)" },
+    { "id": "pk_gen3",   "name": "Pokémon Gen 3 (Hoenn)",    "swatch": "linear-gradient(135deg, #38b000 0%, #184e77 100%)" },
+    { "id": "pk_gen4",   "name": "Pokémon Gen 4 (Sinnoh)",   "swatch": "linear-gradient(135deg, #4cc9f0 0%, #2b2d42 100%)" },
+    { "id": "pk_gen5",   "name": "Pokémon Gen 5 (Teselia)",  "swatch": "linear-gradient(135deg, #f8f9fa 50%, #1b1f24 50%)" },
+    { "id": "pk_rotom",  "name": "Pokémon Pokédex Moderna",  "swatch": "linear-gradient(135deg, #e63946 50%, #ffffff 50%)" }
+  ],
+  "windowStylesCss": "window-styles.css",
+  "windowStyles": [
+    { "id": "pk_rpg",    "name": "Pokémon RPG Clásico (GB / GBA)", "swatch": "linear-gradient(135deg, #f8f8f0 55%, #283038 55%)" },
+    { "id": "pk_ds",     "name": "Pokémon DS (PokéNav / Pokétch)", "swatch": "linear-gradient(135deg, #2b7a9b 50%, #dce3ec 50%)" },
+    { "id": "pk_modern", "name": "Pokémon Moderno (Pokédex)",      "swatch": "linear-gradient(135deg, #e63946 50%, #f6f7fb 50%)" }
+  ],
+  "widgets": [
+    {
+      "type": "pk_team",
+      "label": "Equipo Pokémon (6 Slots)",
+      "shortLabel": "Equipo Pokémon",
+      "addLabel": "Añadir Equipo Pokémon",
+      "entry": "team.html",
+      "minW": 180,
+      "minH": 96,
+      "defW": 520,
+      "defH": 176,
+      "defaultVisible": true
+    },
+    {
+      "type": "pk_badges",
+      "label": "Medallas Pokémon",
+      "shortLabel": "Medallas",
+      "addLabel": "Añadir Medallas Pokémon",
+      "entry": "badges.html",
+      "minW": 180,
+      "minH": 54,
+      "defW": 460,
+      "defH": 86,
+      "defaultVisible": true
+    }
+  ],
+  "runtimeScripts": [
+    "pokemon-data.js",
+    "runtime.js"
+  ]
+}
