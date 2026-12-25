@@ -1,7 +1,7 @@
 ﻿{
   "id": "pokemon",
   "name": "Pokémon Overlay Pack",
-  "version": "1.0.0",
+  "version": "1.1.1",
   "author": "Wolfy",
   "description": "Equipo Pokémon (6 slots con PokéAPI), vitrina de medallas por juego y skins generacionales.",
   "enabled": true,
